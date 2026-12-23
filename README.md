@@ -14,3 +14,4 @@
 - [Is My Computer On Fire](http://ismycomputeronfire.com/)
 - [crzy.site](https://crzy.site/)
 - [iambored.site](https://iambored.site/) - An interactive web platform designed to help users break out of boredom by teleporting them to a random, curated website.
+- [Snowfield](https://yorben.me/snowfield/) - One snow-covered world map that everybody draws on together. After about a day it has all snowed over.
